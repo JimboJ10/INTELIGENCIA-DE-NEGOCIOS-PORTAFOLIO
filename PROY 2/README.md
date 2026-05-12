@@ -92,6 +92,15 @@ Se compararon distintos modelos de pronóstico para evaluar su precisión. En el
 - Prophet
 - Jupyter Notebook / Google Colab
 
+## Nota sobre el dataset
+
+El archivo `train.csv` no se incluye en el repositorio porque supera el límite de tamaño permitido por GitHub.  
+Puede descargarse desde Kaggle en el dataset público: Corporación Favorita Grocery Sales Forecasting.
+
+Una vez descargado, debe colocarse en:
+
+PROY 2/Data/train.csv
+
 ## Estructura
 
 ```text
